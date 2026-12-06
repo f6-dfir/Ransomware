@@ -1,0 +1,2 @@
+ccf0461bdc53334fac65273d75b0da2e1c5f19db1930230eb5877dacf9a90a58	HScriptDec.exe
+5ab9284ce4bafde7aa01fb0106ec8a130272ea08c1ab85a6fa3681815e4d8e69	HScriptDec64.exe
